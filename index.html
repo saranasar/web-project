@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Questions</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<h2>Question 1: Hello World</h2>
+<button id="q1_btn">Click Me</button>
+<hr>
+
+<h2>Question 2: Calculator</h2>
+<input type="text" id="calc_display" disabled><br>
+<button onclick="press('1')">1</button>
+<button onclick="press('2')">2</button>
+<button onclick="press('3')">3</button>
+<button onclick="press('+')">+</button><br>
+
+<button onclick="press('4')">4</button>
+<button onclick="press('5')">5</button>
+<button onclick="press('6')">6</button>
+<button onclick="press('-')">-</button><br>
+
+<button onclick="press('7')">7</button>
+<button onclick="press('8')">8</button>
+<button onclick="press('9')">9</button>
+<button onclick="press('*')">*</button><br>
+
+<button onclick="press('0')">0</button>
+<button onclick="press('/')">/</button>
+<button onclick="calculate()">=</button>
+<button onclick="clearDisplay()">C</button>
+<hr>
+
+<h2>Question 3: To-Do List</h2>
+<input id="todo_input" type="text" placeholder="Enter the task">
+<button id="todo_add">Add</button>
+<ul id="todo_list"></ul>
+<hr>
+
+<h2>Question 4: Random Number Generator</h2>
+<button id="rand_btn">Generate</button>
+<p id="rand_output"></p>
+<hr>
+
+<h2>Question 5: Temperature Converter</h2>
+<input type="number" id="cel" placeholder="Celsius">
+<input type="number" id="far" placeholder="Fahrenheit">
+<button id="temp_convert">Convert</button>
+<hr>
+
+<h2>Question 6: Palindrome Checker</h2>
+<input id="pal_input" type="text" placeholder="Enter word">
+<button id="pal_btn">Check</button>
+<p id="pal_result"></p>
+<hr>
+
+<h2>Question 7: Timer</h2>
+<h1 id="timer">0</h1>
+<button id="start_timer">Start</button>
+<button id="stop_timer">Stop</button>
+<hr>
+
+<h2>Question 8: Dropdown Menu</h2>
+<select id="dropdown">
+    <option value="carrot">Carrot</option>
+    <option value="Beetroot">Mango</option>
+    <option value="Ginjer">Banana</option>
+</select>
+<button id="drop_btn">Show</button>
+<p id="drop_result"></p>
+
+</body>
+</html>
